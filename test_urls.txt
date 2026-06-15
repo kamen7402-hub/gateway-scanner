@@ -1,0 +1,6 @@
+# Test URLs
+tokopedia.com
+shopee.co.id
+bukalapak.com
+blibli.com
+lazada.co.id
